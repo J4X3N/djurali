@@ -340,3 +340,9 @@ dict(region="Legendary", note="The one true legendary. Name to be chosen by Jax.
        desc="It shaped the rivers and waterholes with\nits body. Rain falls where it moves.\nIt cannot be owned. When the land is\nwronged, it withdraws."),
 ]),
 ]
+
+# ---- Scope decision (Dec 2026): 30 new Pokémon + the original 151 ----
+# Families not listed here stay in this file in case they come back later, but are not built.
+KEEP = ["DEVLET", "WEDGLING", "PLATYPIP", "WOMBUB", "FUNNELET", "CASSOWEE",
+        "HATCHELL", "SNAPLET", "JOEYLET", "QUOKKIT", "SERPENT"]
+FAMILIES = [f for f in FAMILIES if f["stages"][0]["key"] in KEEP]
