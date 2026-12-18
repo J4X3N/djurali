@@ -660,26 +660,28 @@
         .pokemonOffset = 19,
         .trainerScale = 256,
         .trainerOffset = 0,
-        // PLACEHOLDER graphics: borrowed from SPECIES_TEDDIURSA
-        .frontPic = gMonFrontPic_Teddiursa,
-        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(32, 40) : MON_COORDS_SIZE(40, 40),
-        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 13 : 12,
+        // Custom Djurali sprites (graphics/pokemon/wombub)
+        .frontPic = gMonFrontPic_Wombub,
+        .frontPicSize = MON_COORDS_SIZE(44, 36),
+        .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(1, 30),
-            ANIMCMD_FRAME(0, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
         ),
-        .frontAnimId = ANIM_V_STRETCH,
-        .backPic = gMonBackPic_Teddiursa,
-        .backPicSize = MON_COORDS_SIZE(48, 48),
-        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 8 : 10,
-        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
-        .palette = gMonPalette_Teddiursa,
-        .shinyPalette = gMonShinyPalette_Teddiursa,
-        .iconSprite = gMonIcon_Teddiursa,
-        .iconPalIndex = 0,
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Wombub,
+        .backPicSize = MON_COORDS_SIZE(52, 43),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Wombub,
+        .shinyPalette = gMonShinyPalette_Wombub,
+        .iconSprite = gMonIcon_Wombub,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-2, 1, SHADOW_SIZE_S)
-        FOOTPRINT(Teddiursa)
+        FOOTPRINT(Wombub)
+        // PLACEHOLDER overworld (follower) sprite: borrowed from SPECIES_TEDDIURSA
         OVERWORLD(
             sPicTable_Teddiursa,
             SIZE_32x32,
@@ -726,32 +728,28 @@
         .pokemonOffset = 0,
         .trainerScale = 256,
         .trainerOffset = 0,
-        // PLACEHOLDER graphics: borrowed from SPECIES_URSARING
-        .frontPic = gMonFrontPic_Ursaring,
-        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(56, 64) : MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 1 : 0,
+        // Custom Djurali sprites (graphics/pokemon/burrowbat)
+        .frontPic = gMonFrontPic_Burrowbat,
+        .frontPicSize = MON_COORDS_SIZE(56, 43),
+        .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(1, 40),
-            ANIMCMD_FRAME(0, 20),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
         ),
-        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_V_SHAKE : ANIM_H_SHAKE,
-        .backPic = gMonBackPic_Ursaring,
-        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 64) : MON_COORDS_SIZE(56, 64),
-        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 3 : 2,
-        .backAnimId = BACK_ANIM_V_SHAKE,
-        .palette = gMonPalette_Ursaring,
-        .shinyPalette = gMonShinyPalette_Ursaring,
-        .iconSprite = gMonIcon_Ursaring,
-        .iconPalIndex = 2,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_UrsaringF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
-        .backPicFemale = gMonBackPic_UrsaringF,
-        .backPicSizeFemale = MON_COORDS_SIZE(56, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Burrowbat,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Burrowbat,
+        .shinyPalette = gMonShinyPalette_Burrowbat,
+        .iconSprite = gMonIcon_Burrowbat,
+        .iconPalIndex = 3,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(1, 14, SHADOW_SIZE_L)
-        FOOTPRINT(Ursaring)
+        FOOTPRINT(Burrowbat)
+        // PLACEHOLDER overworld (follower) sprite: borrowed from SPECIES_URSARING
         OVERWORLD(
             sPicTable_Ursaring,
             SIZE_32x32,
@@ -800,27 +798,28 @@
         .pokemonOffset = 4,
         .trainerScale = 423,
         .trainerOffset = 11,
-        // PLACEHOLDER graphics: borrowed from SPECIES_SNORLAX
-        .frontPic = gMonFrontPic_Snorlax,
-        .frontPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 56) : MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 5 : 1,
+        // Custom Djurali sprites (graphics/pokemon/diprotitan)
+        .frontPic = gMonFrontPic_Diprotitan,
+        .frontPicSize = MON_COORDS_SIZE(60, 64),
+        .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
-            ANIMCMD_FRAME(1, 50),
-            ANIMCMD_FRAME(1, 50),
-            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(0, 15),
+            ANIMCMD_FRAME(1, 15),
+            ANIMCMD_FRAME(0, 15),
         ),
-        .frontAnimId = P_GBA_STYLE_SPECIES_GFX ? ANIM_SWING_CONCAVE : ANIM_V_STRETCH,
-        .backPic = gMonBackPic_Snorlax,
-        .backPicSize = P_GBA_STYLE_SPECIES_GFX ? MON_COORDS_SIZE(64, 48) : MON_COORDS_SIZE(64, 40),
-        .backPicYOffset = P_GBA_STYLE_SPECIES_GFX ? 11 : 13,
-        .backAnimId = BACK_ANIM_DIP_RIGHT_SIDE,
-        .palette = gMonPalette_Snorlax,
-        .shinyPalette = gMonShinyPalette_Snorlax,
-        .iconSprite = gMonIcon_Snorlax,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
-        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_Diprotitan,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Diprotitan,
+        .shinyPalette = gMonShinyPalette_Diprotitan,
+        .iconSprite = gMonIcon_Diprotitan,
+        .iconPalIndex = 4,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
-        FOOTPRINT(Snorlax)
+        FOOTPRINT(Diprotitan)
+        // PLACEHOLDER overworld (follower) sprite: borrowed from SPECIES_SNORLAX
         OVERWORLD(
             sPicTable_Snorlax,
             SIZE_32x32,

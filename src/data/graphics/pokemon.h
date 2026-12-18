@@ -27736,6 +27736,30 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Stormwedge[] = INCGFX_U8("graphics/pokemon/stormwedge/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Wombub[] = INCGFX_U32("graphics/pokemon/wombub/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Wombub[] = INCGFX_U16("graphics/pokemon/wombub/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Wombub[] = INCGFX_U32("graphics/pokemon/wombub/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Wombub[] = INCGFX_U16("graphics/pokemon/wombub/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Wombub[] = INCGFX_U8("graphics/pokemon/wombub/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Wombub[] = INCGFX_U8("graphics/pokemon/wombub/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Burrowbat[] = INCGFX_U32("graphics/pokemon/burrowbat/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Burrowbat[] = INCGFX_U16("graphics/pokemon/burrowbat/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Burrowbat[] = INCGFX_U32("graphics/pokemon/burrowbat/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Burrowbat[] = INCGFX_U16("graphics/pokemon/burrowbat/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Burrowbat[] = INCGFX_U8("graphics/pokemon/burrowbat/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Burrowbat[] = INCGFX_U8("graphics/pokemon/burrowbat/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Diprotitan[] = INCGFX_U32("graphics/pokemon/diprotitan/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Diprotitan[] = INCGFX_U16("graphics/pokemon/diprotitan/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Diprotitan[] = INCGFX_U32("graphics/pokemon/diprotitan/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Diprotitan[] = INCGFX_U16("graphics/pokemon/diprotitan/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Diprotitan[] = INCGFX_U8("graphics/pokemon/diprotitan/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Diprotitan[] = INCGFX_U8("graphics/pokemon/diprotitan/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
 // ---- DJURALI GRAPHICS END ----
 
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");

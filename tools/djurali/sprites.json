@@ -1,4 +1,16 @@
 {
+  "burrowbat": {
+    "backSize": [
+      64,
+      48
+    ],
+    "float": false,
+    "frontSize": [
+      56,
+      43
+    ],
+    "iconPal": 3
+  },
   "devlet": {
     "backSize": [
       54,
@@ -10,6 +22,18 @@
       38
     ],
     "iconPal": 2
+  },
+  "diprotitan": {
+    "backSize": [
+      64,
+      64
+    ],
+    "float": false,
+    "frontSize": [
+      60,
+      64
+    ],
+    "iconPal": 4
   },
   "gnashdev": {
     "backSize": [
@@ -68,6 +92,18 @@
     "frontSize": [
       35,
       44
+    ],
+    "iconPal": 3
+  },
+  "wombub": {
+    "backSize": [
+      52,
+      43
+    ],
+    "float": false,
+    "frontSize": [
+      44,
+      36
     ],
     "iconPal": 3
   }
