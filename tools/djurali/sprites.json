@@ -1,0 +1,38 @@
+{
+  "devlet": {
+    "backSize": [
+      48,
+      46
+    ],
+    "float": false,
+    "frontSize": [
+      40,
+      37
+    ],
+    "iconPal": 5
+  },
+  "gnashdev": {
+    "backSize": [
+      60,
+      54
+    ],
+    "float": false,
+    "frontSize": [
+      52,
+      46
+    ],
+    "iconPal": 5
+  },
+  "nightscreech": {
+    "backSize": [
+      52,
+      64
+    ],
+    "float": true,
+    "frontSize": [
+      50,
+      62
+    ],
+    "iconPal": 0
+  }
+}
