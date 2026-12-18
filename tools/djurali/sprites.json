@@ -34,5 +34,41 @@
       62
     ],
     "iconPal": 0
+  },
+  "stormwedge": {
+    "backSize": [
+      64,
+      62
+    ],
+    "float": true,
+    "frontSize": [
+      64,
+      62
+    ],
+    "iconPal": 5
+  },
+  "wedgewing": {
+    "backSize": [
+      64,
+      59
+    ],
+    "float": true,
+    "frontSize": [
+      56,
+      52
+    ],
+    "iconPal": 5
+  },
+  "wedgling": {
+    "backSize": [
+      30,
+      48
+    ],
+    "float": false,
+    "frontSize": [
+      24,
+      40
+    ],
+    "iconPal": 3
   }
 }

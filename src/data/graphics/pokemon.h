@@ -27712,6 +27712,30 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Nightscreech[] = INCGFX_U8("graphics/pokemon/nightscreech/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Wedgling[] = INCGFX_U32("graphics/pokemon/wedgling/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Wedgling[] = INCGFX_U16("graphics/pokemon/wedgling/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Wedgling[] = INCGFX_U32("graphics/pokemon/wedgling/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Wedgling[] = INCGFX_U16("graphics/pokemon/wedgling/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Wedgling[] = INCGFX_U8("graphics/pokemon/wedgling/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Wedgling[] = INCGFX_U8("graphics/pokemon/wedgling/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Wedgewing[] = INCGFX_U32("graphics/pokemon/wedgewing/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Wedgewing[] = INCGFX_U16("graphics/pokemon/wedgewing/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Wedgewing[] = INCGFX_U32("graphics/pokemon/wedgewing/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Wedgewing[] = INCGFX_U16("graphics/pokemon/wedgewing/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Wedgewing[] = INCGFX_U8("graphics/pokemon/wedgewing/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Wedgewing[] = INCGFX_U8("graphics/pokemon/wedgewing/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
+    const u32 gMonFrontPic_Stormwedge[] = INCGFX_U32("graphics/pokemon/stormwedge/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Stormwedge[] = INCGFX_U16("graphics/pokemon/stormwedge/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Stormwedge[] = INCGFX_U32("graphics/pokemon/stormwedge/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Stormwedge[] = INCGFX_U16("graphics/pokemon/stormwedge/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Stormwedge[] = INCGFX_U8("graphics/pokemon/stormwedge/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Stormwedge[] = INCGFX_U8("graphics/pokemon/stormwedge/footprint.png", ".1bpp");
+#endif //P_FOOTPRINTS
 // ---- DJURALI GRAPHICS END ----
 
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
