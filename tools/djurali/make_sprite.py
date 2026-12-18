@@ -114,14 +114,14 @@ def build_palette(images, ncolors=15):
                     h, l, s = colorsys.rgb_to_hls(*(v / 255 for v in c))
                     # small bright details (eyes, ears, mouths, flames) would get lost
                     # among the big dark areas, so they count extra
-                    weight = 8 if (s > 0.35 and l > 0.15) else 1
+                    weight = 4 if (s > 0.35 and l > 0.15) else 1
                     opaque.extend([c] * weight)
     side = int(len(opaque) ** 0.5) + 1
     sample = Image.new("RGB", (side, side), opaque[0])
     sp = sample.load()
     for i, c in enumerate(opaque):
         sp[i % side, i // side] = c
-    q = sample.quantize(colors=ncolors, method=Image.Quantize.MEDIANCUT)
+    q = sample.quantize(colors=ncolors, method=Image.Quantize.MEDIANCUT, kmeans=4)
     pal = q.getpalette()[: ncolors * 3]
     cols = [tuple(pal[i * 3:i * 3 + 3]) for i in range(ncolors)]
     # snap to GBA 5-bit colour

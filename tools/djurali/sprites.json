@@ -38,36 +38,36 @@
   "stormwedge": {
     "backSize": [
       64,
-      62
+      45
     ],
     "float": true,
     "frontSize": [
       64,
-      62
+      55
     ],
     "iconPal": 5
   },
   "wedgewing": {
     "backSize": [
       64,
-      59
+      64
     ],
     "float": true,
     "frontSize": [
-      56,
-      52
+      58,
+      58
     ],
     "iconPal": 5
   },
   "wedgling": {
     "backSize": [
-      30,
-      48
+      41,
+      52
     ],
     "float": false,
     "frontSize": [
-      24,
-      40
+      35,
+      44
     ],
     "iconPal": 3
   }

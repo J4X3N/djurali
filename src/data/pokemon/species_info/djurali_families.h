@@ -245,7 +245,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/wedgling)
         .frontPic = gMonFrontPic_Wedgling,
-        .frontPicSize = MON_COORDS_SIZE(24, 40),
+        .frontPicSize = MON_COORDS_SIZE(35, 44),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -254,7 +254,7 @@
         ),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_Wedgling,
-        .backPicSize = MON_COORDS_SIZE(30, 48),
+        .backPicSize = MON_COORDS_SIZE(41, 52),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Wedgling,
@@ -314,7 +314,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/wedgewing)
         .frontPic = gMonFrontPic_Wedgewing,
-        .frontPicSize = MON_COORDS_SIZE(56, 52),
+        .frontPicSize = MON_COORDS_SIZE(58, 58),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -324,7 +324,7 @@
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .enemyMonElevation = 8,
         .backPic = gMonBackPic_Wedgewing,
-        .backPicSize = MON_COORDS_SIZE(64, 59),
+        .backPicSize = MON_COORDS_SIZE(64, 64),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Wedgewing,
@@ -384,7 +384,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/stormwedge)
         .frontPic = gMonFrontPic_Stormwedge,
-        .frontPicSize = MON_COORDS_SIZE(64, 62),
+        .frontPicSize = MON_COORDS_SIZE(64, 55),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -394,7 +394,7 @@
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .enemyMonElevation = 8,
         .backPic = gMonBackPic_Stormwedge,
-        .backPicSize = MON_COORDS_SIZE(64, 62),
+        .backPicSize = MON_COORDS_SIZE(64, 45),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Stormwedge,
