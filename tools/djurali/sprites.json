@@ -1,39 +1,39 @@
 {
   "devlet": {
     "backSize": [
-      48,
-      46
+      54,
+      47
     ],
     "float": false,
     "frontSize": [
-      40,
-      37
+      46,
+      38
     ],
-    "iconPal": 5
+    "iconPal": 2
   },
   "gnashdev": {
     "backSize": [
-      60,
-      54
+      62,
+      58
     ],
     "float": false,
     "frontSize": [
-      52,
-      46
+      54,
+      50
     ],
     "iconPal": 5
   },
   "nightscreech": {
     "backSize": [
-      52,
+      59,
       64
     ],
     "float": true,
     "frontSize": [
-      50,
+      58,
       62
     ],
-    "iconPal": 0
+    "iconPal": 5
   },
   "stormwedge": {
     "backSize": [

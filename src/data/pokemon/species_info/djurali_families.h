@@ -37,7 +37,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/devlet)
         .frontPic = gMonFrontPic_Devlet,
-        .frontPicSize = MON_COORDS_SIZE(40, 37),
+        .frontPicSize = MON_COORDS_SIZE(46, 38),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -46,13 +46,13 @@
         ),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_Devlet,
-        .backPicSize = MON_COORDS_SIZE(48, 46),
+        .backPicSize = MON_COORDS_SIZE(54, 47),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Devlet,
         .shinyPalette = gMonShinyPalette_Devlet,
         .iconSprite = gMonIcon_Devlet,
-        .iconPalIndex = 5,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, 2, SHADOW_SIZE_M)
         FOOTPRINT(Devlet)
@@ -107,7 +107,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/gnashdev)
         .frontPic = gMonFrontPic_Gnashdev,
-        .frontPicSize = MON_COORDS_SIZE(52, 46),
+        .frontPicSize = MON_COORDS_SIZE(54, 50),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -116,7 +116,7 @@
         ),
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .backPic = gMonBackPic_Gnashdev,
-        .backPicSize = MON_COORDS_SIZE(60, 54),
+        .backPicSize = MON_COORDS_SIZE(62, 58),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Gnashdev,
@@ -177,7 +177,7 @@
         .trainerOffset = 0,
         // Custom Djurali sprites (graphics/pokemon/nightscreech)
         .frontPic = gMonFrontPic_Nightscreech,
-        .frontPicSize = MON_COORDS_SIZE(50, 62),
+        .frontPicSize = MON_COORDS_SIZE(58, 62),
         .frontPicYOffset = 0,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 15),
@@ -187,13 +187,13 @@
         .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
         .enemyMonElevation = 8,
         .backPic = gMonBackPic_Nightscreech,
-        .backPicSize = MON_COORDS_SIZE(52, 64),
+        .backPicSize = MON_COORDS_SIZE(59, 64),
         .backPicYOffset = 6,
         .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
         .palette = gMonPalette_Nightscreech,
         .shinyPalette = gMonShinyPalette_Nightscreech,
         .iconSprite = gMonIcon_Nightscreech,
-        .iconPalIndex = 0,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(4, 6, SHADOW_SIZE_L)
         FOOTPRINT(Nightscreech)
